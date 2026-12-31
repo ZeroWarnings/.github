@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions
+    url: https://github.com/orgs/ZeroWarnings/discussions/categories/q-a
+    about: Not sure if it's a bug? Ask here first.
+  - name: Ideas
+    url: https://github.com/orgs/ZeroWarnings/discussions/categories/ideas
+    about: Talk an idea through before it becomes a feature request.

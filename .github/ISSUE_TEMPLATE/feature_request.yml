@@ -1,0 +1,21 @@
+name: Feature request
+description: Something you'd like a project to do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Tell us what you can't do today, or what takes too long.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would make it better?
+      description: A rough idea is fine. We can work it out together.
+  - type: textarea
+    id: other
+    attributes:
+      label: Anything else?
+      description: Would you like to build it yourself? Say so here, even if you're not sure how yet.
