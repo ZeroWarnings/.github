@@ -12,7 +12,7 @@
 
 ### *"It's the last line of a good build. We don't always get there on the first try."*
 
-**Zero Warnings** is a place to build open source apps and tools together. Pick a project that you like, learn how it works, and help decide where it goes next. If you'd like to stay, you can become a member.
+**Zero Warnings** is a place to build open source apps and tools together. Pick a project that you like, learn how it works, and help make it better. If you'd like to stay, you can become a member.
 
 </div>
 
@@ -23,7 +23,7 @@ You don't need to be an expert, and code isn't the only way in.
 1. **Pick a project and say hello.** Have a look at the [projects](https://github.com/ZeroWarnings/.github/blob/main/profile/PROJECTS.md), then tell us in the [discussions](https://github.com/orgs/ZeroWarnings/discussions) which one you like and what you'd do with it. Not sure yet? Say that too, and we'll find something together.
 2. **Help with something.** Fix a bug, test a new version on your device, translate an app, sort through the issues, or make the docs clearer. The [good first issues](https://github.com/search?q=org%3AZeroWarnings+is%3Aissue+state%3Aopen+label%3A%22good+first+issue%22&type=issues) are small and ready to pick up.
 3. **Ask to join.** After a few good contributions, just ask, or you may get an invite first. There's no form to fill in and no number to reach. Right now, Stiven sends the invites.
-4. **Make it yours.** As a member, you have your name in the organization and a say in where the projects go. If there's one you really care about, you can look after it.
+4. **Keep building.** As a member, you have your name in the organization, and you help as much or as little as you like. Members who have been here for a while may help shape a project, or look after one.
 
 [How to contribute](https://github.com/ZeroWarnings/.github/blob/main/CONTRIBUTING.md) has the details, and the few rules we have.
 

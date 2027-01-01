@@ -18,7 +18,7 @@ Zero Warnings is a home for open source apps and tools, and for the people who l
 - **What we make** · Reading and streaming apps, disk tools, an emulator, a decompiler, browser tools, and new software for old iPhones
 - **How we make it** · In the open, and without a server or an account unless the job really needs one
 - **What we believe** · If it's a black box, we want to see inside it. That goes for our own projects too, so ask how anything works
-- **Where we are** · One person started all of it and still does most of it. We'd like each project to have people who care about it, and a say for everyone who joins in
+- **Where we are** · One person started all of it and still does most of it. We'd like each project to have people who care about it
 
 ## 🤝 The People
 
@@ -50,9 +50,10 @@ Say hello, help with something, and after a few good contributions, ask to join.
 As a member, you get:
 
 - **Your name in the organization** · You can show it on your own profile too
-- **A say** · You help decide where the projects go
 - **Access to the projects you work on** · Enough to sort issues, or to work on the code directly
-- **A project to look after, if you want one** · A part of it or all of it. We talk about what fits
+- **No obligation** · Help as much or as little as you like
+
+Members who have been here for a while may help shape a project, or look after one.
 
 ## ⚡ Languages & Tools
 

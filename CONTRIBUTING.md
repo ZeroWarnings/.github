@@ -27,9 +27,10 @@ you may get an invite first. There's no form, no fixed number, and nothing
 happens automatically. Right now, Stiven sends the invites, and "not yet" comes
 with a reason.
 
-As a member, you have your name in the organization, a say in where the projects
-go, and access to the projects you work on. You can also look after a project,
-or a part of one. We'll talk about what fits.
+As a member, you have your name in the organization and access to the projects
+you work on. You don't owe anyone your time, so help as much or as little as you
+like. Members who have been here for a while may help shape a project, or look
+after one.
 
 ## Before you start
 
