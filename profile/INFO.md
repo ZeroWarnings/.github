@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"/>
-<img src="assets/banner-light.svg" width="100%" alt="Zero Warnings"/>
+<source media="(prefers-color-scheme: dark)" srcset="assets/banner-front-dark.svg"/>
+<img src="assets/banner-front-light.svg" width="100%" alt="Zero Warnings"/>
 </picture>
 
 </div>
