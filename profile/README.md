@@ -35,7 +35,9 @@ You don't need to be an expert, and code isn't the only way in.
 
 ## 🤝 The People
 
-[Stiven Gjekaj](https://github.com/Stiven-Gjekaj) started these projects and still does most of the work. The goal is for that to change. Some people have already [added something of their own](https://github.com/ZeroWarnings/.github/blob/main/profile/INFO.md#-the-people), and there's room for you too.
+- **[Stiven Gjekaj](https://github.com/Stiven-Gjekaj)** · Started these projects and still does most of the work. The goal is for that to change
+- **[Contributors](https://github.com/ZeroWarnings/.github/blob/main/profile/INFO.md#-the-people)** · People who have already added something of their own
+- **You** · There's room for you too
 
 <div align="center">
 
