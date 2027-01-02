@@ -14,6 +14,8 @@
 
 **Zero Warnings** is a place to build open source apps and tools together. Pick a project that you like, learn how it works, and help make it better. If you'd like to stay, you can become a member.
 
+English · [简体中文](https://github.com/ZeroWarnings/.github/blob/main/profile/README.zh-CN.md)
+
 </div>
 
 ## 🌱 How to Join
